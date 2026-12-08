@@ -1,10 +1,12 @@
 # Chip supply chain map
 
-87 nodes, 205 edges, and 113 sources. Click a lithography node and the graph reminds you that a supply chain can fit on a screen only after you remove the panic.
+89 nodes, 210 edges, and 115 sources. Click a lithography node and the graph reminds you that a supply chain can fit on a screen only after you remove the panic.
 
 **Live:** [chip-supply-chain-map.vercel.app](https://chip-supply-chain-map.vercel.app/)
 
 ![Graph overview](./public/screenshots/hero.png)
+
+The December 8 update follows Vera Rubin NVL72 into two cloud offerings and AMD Helios into three reported customer workloads. The financial overlay gives each company’s quarterly Data Center revenue. Neither company disclosed product revenue for these racks.
 
 ## What you can do
 
@@ -60,10 +62,10 @@ output directory: dist
 
 ## Data
 
-- `src/data/nodes.csv` - 87 companies and high-level attributes.
-- `src/data/edges.csv` - 205 directional dependencies.
+- `src/data/nodes.csv` - 89 companies and platforms with high-level attributes.
+- `src/data/edges.csv` - 210 directional dependencies.
 - `src/data/financial_sensitivity.csv` - sourced public-company revenue, capex, backlog, and exposure records keyed by node and scenario.
-- `src/data/sources.md` - 113 source IDs used by the CSV files.
+- `src/data/sources.md` - 115 source IDs used by the CSV files.
 
 Sources favor official annual reports, SEC and company pages, and industry reports from SIA, BCG, and SEMI. Some supplier-customer edges are public-claim heuristics where companies do not disclose exact volumes or customer mix.
 

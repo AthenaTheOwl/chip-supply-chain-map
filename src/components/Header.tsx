@@ -16,7 +16,7 @@ export function Header() {
         <div className="flex flex-wrap items-center gap-2">
           <span
             className="inline-flex items-center rounded border border-[#b9ad9c] bg-white px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#4d4840]"
-            title={`Sources checked through ${snapshot.sources_checked_through}; ${snapshot.node_count} nodes, ${snapshot.edge_count} edges, ${snapshot.source_count} sources.`}
+            title={`Top 20 source review through ${snapshot.sources_checked_through}; ${snapshot.node_count} nodes, ${snapshot.edge_count} edges, ${snapshot.source_count} sources.`}
           >
             {snapshot.label}
           </span>

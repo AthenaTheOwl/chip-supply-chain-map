@@ -12,6 +12,8 @@ hua-hong,Hua Hong Semiconductor,foundry,mature-node,CN,Shanghai,1347.HK,1996,Chi
 nvidia,NVIDIA,fabless,gpu,US,Santa Clara,NVDA,1993,AI accelerator and GPU platform leader,s11
 amd,AMD,fabless,cpu-gpu,US,Santa Clara,AMD,1969,CPU GPU and accelerator designer,s12
 nvidia-blackwell-gb200,NVIDIA Blackwell GB200,fabless,ai-accelerator-platform,US,Santa Clara,NVDA,2024,Grace Blackwell GB200 platform for training and real time inference,s83
+nvidia-vera-rubin-nvl72,NVIDIA Vera Rubin NVL72,fabless,ai-accelerator-platform,US,Santa Clara,NVDA,2026,Rack-scale platform available through Google Cloud and Oracle Cloud Infrastructure,s114
+amd-helios,AMD Helios,fabless,ai-accelerator-platform,US,Santa Clara,AMD,2026,First Helios systems combine Instinct MI450 Series GPUs with sixth-generation EPYC CPUs,s115
 amd-instinct-mi-family,AMD Instinct MI300X MI325X MI355X,fabless,ai-accelerator-platform,US,Santa Clara,AMD,2023,Instinct accelerator family for generative AI training and inference,s84
 cerebras-wse-cs,Cerebras WSE CS,fabless,wafer-scale-ai,US,Sunnyvale,private,2016,Wafer scale WSE and CS systems for frontier AI training,s86
 groq-lpu,Groq LPU,fabless,inference-accelerator,US,Mountain View,private,2016,Language Processing Unit platform for low latency AI inference,s87

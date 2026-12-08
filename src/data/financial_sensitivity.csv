@@ -1,5 +1,7 @@
 company,ticker,node_id,scenario_id,metric_name,metric_value,period,source_id,sensitivity_band,note
 NVIDIA,NVDA,nvidia,blackwell-mi-supply-drought,Data Center revenue,USD 193.7B,FY2026,s104,high,Blackwell shipment timing is tied to HBM and advanced packaging availability
+NVIDIA,NVDA,nvidia-vera-rubin-nvl72,ai-demand-spike,Data Center revenue,USD 107.6B,Q3 FY2027,s114,high,Quarterly segment revenue across the full Data Center business; Rubin revenue is not broken out
+AMD,AMD,amd-helios,ai-demand-spike,Data Center revenue,USD 8.5B,Q3 FY2026,s115,medium,Quarterly segment revenue includes EPYC CPUs and Instinct GPUs; Helios revenue is not broken out
 AMD,AMD,amd,blackwell-mi-supply-drought,Data Center revenue,USD 16.6B,FY2025,s105,high,Instinct and EPYC growth put accelerator supply near the earnings surface
 AMD,AMD,amd-instinct-mi-family,hbm-cowos-crunch,Data Center revenue,USD 16.6B,FY2025,s105,medium,Instinct shipment ramps depend on HBM and advanced packaging supply
 TSMC,TSM,tsmc,taiwan-ai-cluster-stress,Consolidated revenue,USD 122.42B,FY2025,s106,high,Taiwan leading edge and packaging concentration ties regional stress to revenue timing

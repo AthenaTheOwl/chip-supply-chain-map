@@ -182,6 +182,11 @@ meta,nvidia,procures-from-fabless,critical,AI training accelerator demand,s67
 aws,nvidia-blackwell-gb200,procures-from-fabless,critical,EC2 P6e GB200 UltraServers for AI training and inference,s94
 microsoft,nvidia-blackwell-gb200,procures-from-fabless,high,Azure Blackwell cloud demand and NVIDIA partnership,s102
 google,nvidia-blackwell-gb200,procures-from-fabless,critical,A4X VMs powered by NVIDIA GB200 NVL72,s95
+google,nvidia-vera-rubin-nvl72,offers-platform,high,Google Cloud offers A5X instances powered by Vera Rubin,s114
+oracle-cloud,nvidia-vera-rubin-nvl72,offers-platform,high,OCI offers Vera Rubin NVL72 systems,s114
+microsoft,amd-helios,runs-workloads-on,high,Microsoft ran workloads on first Helios systems per AMD,s115
+meta,amd-helios,runs-workloads-on,high,Meta ran workloads on first Helios systems per AMD,s115
+oracle-cloud,amd-helios,runs-workloads-on,high,OCI ran workloads on first Helios systems per AMD,s115
 oracle-cloud,nvidia-blackwell-gb200,procures-from-fabless,critical,OCI GB200 NVL72 racks for reasoning and agentic AI,s96
 coreweave,nvidia-blackwell-gb200,procures-from-fabless,critical,Generally available GB200 NVL72 cloud instances,s97
 aws,amd,procures-from-fabless,high,Cloud accelerator and CPU demand,s64

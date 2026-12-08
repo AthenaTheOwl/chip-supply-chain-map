@@ -22,7 +22,9 @@ export const RELATIONS = [
   "packages-for",
   "supplies-memory",
   "procures-from-foundry",
-  "procures-from-fabless"
+  "procures-from-fabless",
+  "offers-platform",
+  "runs-workloads-on"
 ] as const;
 
 export type Relation = (typeof RELATIONS)[number];

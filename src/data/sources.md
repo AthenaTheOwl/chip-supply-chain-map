@@ -115,6 +115,8 @@ Each data row uses a `source_id` below. Many relationship rows are directional h
 - **s111** - Marvell fiscal 2025 financial results. https://investor.marvell.com/news-events/press-releases/detail/109/marvell-technology-inc-reports-fourth-quarter-and-fiscal-year-2025-financial-results *(last_checked: 2026-05-31)*
 - **s112** - CoreWeave fiscal 2025 financial results. https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm *(last_checked: 2026-05-31)*
 - **s113** - Oracle fiscal 2025 Form 10-K. https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm *(last_checked: 2026-05-31)*
+- **s114** - NVIDIA Q3 FY2027 results, November 17. Data Center segment revenue and Vera Rubin cloud availability. https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx *(last_checked: 2026-12-08)*
+- **s115** - AMD Q3 2026 results, November 3. Data Center segment revenue and customers running workloads on the first Helios systems. https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results *(last_checked: 2026-12-08)*
 
 ## scenario-history data
 

@@ -10,8 +10,7 @@ The threshold value matches DEC-MAP-005 (180 days). Override via the
 CHIP_SUPPLY_MAP_FRESHNESS_DAYS env var if a future spec relaxes or
 tightens the rule.
 
-Exit codes: 0 OK or no commit history found, 1 at least one CSV
-older than the threshold.
+Exit codes: 0 current, 1 at least one stale dataset, 2 incomplete history or files.
 """
 
 from __future__ import annotations
@@ -45,7 +44,7 @@ def last_commit_timestamp(rel_path: str) -> int | None:
         )
     except FileNotFoundError:
         print(
-            "check_data_freshness: git not on PATH; skipping freshness check",
+            "check_data_freshness: git not on PATH",
             file=sys.stderr,
         )
         return None
@@ -73,16 +72,16 @@ def main() -> int:
     now = int(time.time())
 
     findings: list[str] = []
-    checked = 0
+    missing: list[str] = []
     for rel in PATHS:
         full = ROOT / rel
         if not full.is_file():
-            print(f"check_data_freshness: {rel} not found; skipping", file=sys.stderr)
+            missing.append(f"{rel}: file not found")
             continue
         ts = last_commit_timestamp(rel)
         if ts is None:
+            missing.append(f"{rel}: commit date unavailable")
             continue
-        checked += 1
         age_days = (now - ts) // SECONDS_PER_DAY
         if (now - ts) > threshold_seconds:
             findings.append(
@@ -93,13 +92,18 @@ def main() -> int:
                 f"check_data_freshness: {rel} OK ({age_days}d / {threshold_days}d)"
             )
 
+    if missing:
+        print("check_data_freshness: incomplete evidence", file=sys.stderr)
+        for finding in missing + findings:
+            print(f"  - {finding}", file=sys.stderr)
+        return 2
     if findings:
         print("check_data_freshness: stale data detected", file=sys.stderr)
         for finding in findings:
             print(f"  - {finding}", file=sys.stderr)
         return 1
 
-    print(f"check_data_freshness OK ({checked} file(s) checked)")
+    print(f"check_data_freshness OK ({len(PATHS)} files checked)")
     return 0
 
 
