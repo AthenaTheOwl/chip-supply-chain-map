@@ -5,6 +5,6 @@
   "sources_checked_through": "2026-05-31",
   "node_count": 89,
   "edge_count": 210,
-  "source_count": 115,
+  "source_count": 117,
   "notes": "Node + edge counts derived from the bundled CSVs at refresh time. The sources_checked_through date is the latest disclosure date the curator confirmed for the top-20 sources (s1-s20)."
 }

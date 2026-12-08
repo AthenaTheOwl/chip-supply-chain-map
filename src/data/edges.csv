@@ -82,13 +82,13 @@ ube,ase,supplies-materials,medium,Polyimide and packaging materials,s47
 ajinomoto,ibiden,supplies-materials,critical,ABF resin film for build-up substrates,s48
 ajinomoto,unimicron,supplies-materials,critical,ABF resin film for build-up substrates,s48
 ajinomoto,shinko,supplies-materials,high,ABF resin film for build-up substrates,s48
-ibiden,nvidia,supplies-substrates,critical,ABF substrates for AI accelerator packages,s49
+ibiden,nvidia,supplies-substrates,critical,NVIDIA reports an Ono reservation advance. Added capacity targets a Q1 2028 ramp.,s116
 ibiden,amd,supplies-substrates,critical,ABF substrates for chiplet packages,s49
 ibiden,apple,supplies-substrates,high,Advanced substrates for custom SoCs,s49
 ibiden,tsmc,supplies-substrates,critical,Substrate support for advanced packaging flow,s49
 ibiden,nvidia-blackwell-gb200,supplies-substrates,critical,ABF substrates for large Blackwell accelerator packages,s49
 ibiden,amd-instinct-mi-family,supplies-substrates,high,ABF substrates for Instinct chiplet accelerator packages,s49
-unimicron,nvidia,supplies-substrates,high,ABF substrates for accelerator packages,s50
+unimicron,nvidia,supplies-substrates,high,NVIDIA reserved KF capacity. Additions are expected from Q2 2027 with full capacity by mid-2028.,s116
 unimicron,amd,supplies-substrates,high,ABF substrates for chiplet packages,s50
 unimicron,broadcom,supplies-substrates,high,ABF substrates for networking ASICs,s50
 unimicron,nvidia-blackwell-gb200,supplies-substrates,high,ABF substrates for Blackwell accelerator packages,s50

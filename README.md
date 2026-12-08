@@ -1,6 +1,6 @@
 # Chip supply chain map
 
-89 nodes, 210 edges, and 115 sources. Click a lithography node and the graph reminds you that a supply chain can fit on a screen only after you remove the panic.
+89 nodes, 210 edges, and 117 sources. Click a lithography node and the graph reminds you that a supply chain can fit on a screen only after you remove the panic.
 
 **Live:** [chip-supply-chain-map.vercel.app](https://chip-supply-chain-map.vercel.app/)
 
@@ -9,6 +9,8 @@
 The December 8 update follows Vera Rubin NVL72 into two cloud offerings and AMD Helios into three reported customer workloads. The financial overlay gives each company’s quarterly Data Center revenue. Neither company disclosed product revenue for these racks.
 
 ## What you can do
+
+For substrate procurement, open the Ibiden or Unimicron edge to NVIDIA. The customer reserved capacity at both. The added capacity is scheduled to start at KF in Q2 2027 and at Ono in Q1 2028. Ibiden’s November approval for a separate Ono investment carries an FY2030 production target. [NVIDIA’s reservation announcement](https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout) · [Ibiden board notice](https://www.ibiden.com/ir/items/261130_koteshisan.pdf)
 
 - Browse a hand-curated semiconductor dependency graph across foundries, fabless design, EDA/IP, equipment, materials, substrates, memory, packaging, hyperscalers, and industrial demand.
 - Click a node to see dependencies, geography, lead times, chokepoint score, investor sensitivity records, and source IDs.

@@ -118,6 +118,9 @@ Each data row uses a `source_id` below. Many relationship rows are directional h
 - **s114** - NVIDIA Q3 FY2027 results, November 17. Data Center segment revenue and Vera Rubin cloud availability. https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx *(last_checked: 2026-12-08)*
 - **s115** - AMD Q3 2026 results, November 3. Data Center segment revenue and customers running workloads on the first Helios systems. https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results *(last_checked: 2026-12-08)*
 
+- **s116** - NVIDIA, October 21, 2026. Substrate reservations at Ono and KF, with separate ramp dates. https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout *(last_checked: 2026-12-08)*
+- **s117** - Ibiden board, November 30, 2026. Planned JPY 171.5 billion equipment investment at Ono with mass production from fiscal 2030. https://www.ibiden.com/ir/items/261130_koteshisan.pdf *(last_checked: 2026-12-08)*
+
 ## scenario-history data
 
 `src/data/nodes_history.csv` carries quarterly chokepoint snapshots from
