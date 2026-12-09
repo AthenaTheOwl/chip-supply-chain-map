@@ -10,7 +10,7 @@ The December 8 update follows Vera Rubin NVL72 into two cloud offerings and AMD 
 
 ## What you can do
 
-For substrate procurement, open the Ibiden or Unimicron edge to NVIDIA. The customer reserved capacity at both. The added capacity is scheduled to start at KF in Q2 2027 and at Ono in Q1 2028. Ibiden’s November approval for a separate Ono investment carries an FY2030 production target. [NVIDIA’s reservation announcement](https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout) · [Ibiden board notice](https://www.ibiden.com/ir/items/261130_koteshisan.pdf)
+For substrate procurement, open the Ibiden or Unimicron edge to NVIDIA. The customer reserved capacity at both. The added capacity is scheduled to start at KF in Q2 2027 and at Ono in Q1 2028. Ibiden’s November 30 board approval of an Ono investment carries an FY2030 production target. [NVIDIA’s reservation announcement](https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout) · [Ibiden board notice](https://www.ibiden.com/ir/items/261130_koteshisan.pdf)
 
 - Browse a hand-curated semiconductor dependency graph across foundries, fabless design, EDA/IP, equipment, materials, substrates, memory, packaging, hyperscalers, and industrial demand.
 - Click a node to see dependencies, geography, lead times, chokepoint score, investor sensitivity records, and source IDs.
@@ -67,7 +67,7 @@ output directory: dist
 - `src/data/nodes.csv` - 89 companies and platforms with high-level attributes.
 - `src/data/edges.csv` - 210 directional dependencies.
 - `src/data/financial_sensitivity.csv` - sourced public-company revenue, capex, backlog, and exposure records keyed by node and scenario.
-- `src/data/sources.md` - 115 source IDs used by the CSV files.
+- `src/data/sources.md` - 117 source IDs used by the CSV files.
 
 Sources favor official annual reports, SEC and company pages, and industry reports from SIA, BCG, and SEMI. Some supplier-customer edges are public-claim heuristics where companies do not disclose exact volumes or customer mix.
 
