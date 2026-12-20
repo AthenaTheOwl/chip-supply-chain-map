@@ -1,6 +1,6 @@
 # Chip supply chain map
 
-89 nodes, 210 edges, and 117 sources. Click a lithography node and the graph reminds you that a supply chain can fit on a screen only after you remove the panic.
+89 nodes, 211 edges, and 119 sources. Click a lithography node and the graph reminds you that a supply chain can fit on a screen only after you remove the panic.
 
 **Live:** [chip-supply-chain-map.vercel.app](https://chip-supply-chain-map.vercel.app/)
 
@@ -9,6 +9,8 @@
 The December 8 update follows Vera Rubin NVL72 into two cloud offerings and AMD Helios into three reported customer workloads. The financial overlay gives each company’s quarterly Data Center revenue. Neither company disclosed product revenue for these racks.
 
 ## What you can do
+
+Select Micron and switch on **HBM and CoWoS crunch**. Micron has fixed pricing and volumes for its 2027 HBM supply. Its custom HBM4E with NVIDIA is still in development. Follow the Apple edge for a different commitment: the partners expect the Virginia fab to start making modem memory in 2028. The watchlist export carries the HBM disclosure and its source. [Micron’s December 17 remarks, page 3](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=3) · [Apple’s December 16 agreement](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
 
 For substrate procurement, open the Ibiden or Unimicron edge to NVIDIA. The customer reserved capacity at both. The added capacity is scheduled to start at KF in Q2 2027 and at Ono in Q1 2028. Ibiden’s November 30 board approval of an Ono investment carries an FY2030 production target. [NVIDIA’s reservation announcement](https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout) · [Ibiden board notice](https://www.ibiden.com/ir/items/261130_koteshisan.pdf)
 

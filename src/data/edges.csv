@@ -4,7 +4,7 @@ asml,samsung-foundry,supplies-equipment,critical,EUV scanners for leading-edge n
 asml,intel-foundry,supplies-equipment,critical,EUV scanners for leading-edge nodes,s22
 asml,sk-hynix,supplies-equipment,high,EUV for advanced DRAM layers,s22
 asml,samsung-memory,supplies-equipment,high,EUV for advanced DRAM layers,s22
-asml,micron,supplies-equipment,high,EUV for advanced DRAM layers,s22
+asml,micron,supplies-equipment,high,Micron secured DUV and EUV systems through the end of the decade and prepaid for EUV capacity.,s118
 asml,smic,supplies-equipment,high,Advanced DUV access and controls shape China node progress,s22
 nikon,umc,supplies-equipment,medium,DUV lithography for mature-node fabs,s23
 nikon,globalfoundries,supplies-equipment,medium,DUV lithography for specialty fabs,s23
@@ -163,7 +163,8 @@ tongfu,amd,packages-for,high,Advanced package assembly and test ecosystem,s63
 tongfu,marvell,packages-for,medium,Assembly and test for networking silicon,s63
 disco,powertech,supplies-equipment,high,Dicing and grinding equipment for memory packaging,s34
 sk-hynix,nvidia,supplies-memory,critical,HBM for AI accelerator platforms,s54
-micron,nvidia,supplies-memory,high,HBM and GDDR for accelerator platforms,s53
+micron,nvidia,supplies-memory,high,Micron and NVIDIA are developing custom HBM4E. Micron gave no shipment date or allocation for that program.,s118
+micron,apple,supplies-memory,high,The December 16 agreements cover memory for Apple cellular modems. The partners expect Manassas production in 2028.,s119
 samsung-memory,nvidia,supplies-memory,high,HBM and GDDR for accelerator platforms,s55
 sk-hynix,nvidia-blackwell-gb200,supplies-memory,critical,HBM3E memory for Blackwell AI platforms,s83
 micron,nvidia-blackwell-gb200,supplies-memory,high,HBM3E memory for Blackwell AI platforms,s101

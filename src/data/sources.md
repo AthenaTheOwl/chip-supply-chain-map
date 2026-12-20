@@ -121,6 +121,9 @@ Each data row uses a `source_id` below. Many relationship rows are directional h
 - **s116** - NVIDIA, October 21, 2026. Substrate reservations at Ono and KF, with separate ramp dates. https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout *(last_checked: 2026-12-08)*
 - **s117** - Ibiden board, November 30, 2026. Planned JPY 171.5 billion capital investment at Ono with mass production from fiscal 2030. https://www.ibiden.com/ir/items/261130_koteshisan.pdf *(last_checked: 2026-12-08)*
 
+- **s118** - Micron FY2027 Q1 prepared remarks, December 17, 2026. Page 3 covers HBM allocation and qualification. Page 6 covers the ASML supply agreement. https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=3 *(last_checked: 2026-12-20)*
+- **s119** - Apple and Micron, December 16, 2026. Modem memory purchase commitments and the expected start of Virginia production. https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ *(last_checked: 2026-12-20)*
+
 ## scenario-history data
 
 `src/data/nodes_history.csv` carries quarterly chokepoint snapshots from
