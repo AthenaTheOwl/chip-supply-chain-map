@@ -114,9 +114,9 @@ state machines, and four workflow declarations.
 - Keep the flat `DECISIONS.md` - generates no executable gate.
 - Framework stack (LangGraph, CrewAI, Strands) - framework soup;
   does not change behavior the gates check.
-- Base CDCP without operating-model layer - leaves the data-update
+- Base CDCP without operating-model layer: leaves the data-update
   coupling gap open.
-- 12-screen control-plane SaaS - premature; markdown ledgers cover
+- 12-screen control-plane SaaS: premature; markdown ledgers cover
   the audit-trail need at current artifact volume.
 
 ## rationale
