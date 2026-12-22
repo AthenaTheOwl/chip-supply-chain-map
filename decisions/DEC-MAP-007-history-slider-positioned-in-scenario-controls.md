@@ -99,13 +99,13 @@ graph reads the same field and recolors via
 
 ## alternatives
 
-- Dedicated History tab - adds a navigation surface to a
+- Dedicated History tab: adds a navigation surface to a
   single-screen app and splits the audience's attention.
-- Modal overlay - hides the graph while the user scrubs, which
+- Modal overlay: hides the graph while the user scrubs, which
   defeats the watch-it-recolor affordance.
-- Top-of-page banner - consumes vertical space on every screen
+- Top-of-page banner: consumes vertical space on every screen
   size.
-- Floating overlay on the graph - overlaps the Legend and the
+- Floating overlay on the graph: overlaps the Legend and the
   pan/zoom affordances.
 
 ## rationale
