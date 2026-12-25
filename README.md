@@ -1,12 +1,20 @@
 # Chip supply chain map
 
-87 nodes, 205 edges, and 113 sources. Click a lithography node and the graph reminds you that a supply chain can fit on a screen only after you remove the panic.
+89 nodes, 211 edges, and 120 sources. Click a lithography node and the graph reminds you that a supply chain can fit on a screen only after you remove the panic.
 
 **Live:** [chip-supply-chain-map.vercel.app](https://chip-supply-chain-map.vercel.app/)
 
 ![Graph overview](./public/screenshots/hero.png)
 
+The December 8 update follows Vera Rubin NVL72 into two cloud offerings and AMD Helios into three reported customer workloads. The financial overlay gives each company’s quarterly Data Center revenue. Neither company disclosed product revenue for these racks.
+
 ## What you can do
+
+Select Micron and switch on **HBM and CoWoS crunch**. Micron has fixed pricing and volumes for its 2027 HBM supply. Its custom HBM4E with NVIDIA is still in development. Follow the Apple edge for a different commitment: the partners expect the Virginia fab to start making modem memory in 2028. The watchlist export carries the HBM disclosure and its source. [Micron’s December 17 remarks, page 3](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=3) · [Apple’s December 16 agreement](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+
+The Micron record also shows how much of its future supply is under contract. Its December 18 filing puts remaining performance obligations at $172 billion on December 3, with about one-fourth expected as revenue over the next twelve months. That figure covers the whole company and rests on committed volumes and minimum pricing. The filing gives no HBM share and says the figure is not expected to indicate future revenue under these contracts. Its strategic customer agreements are take-or-pay, and customers’ deposits make up most of the $26.69 billion of contract liabilities. [Micron Form 10-Q, Note 13](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm)
+
+For substrate procurement, open the Ibiden or Unimicron edge to NVIDIA. The customer reserved capacity at both. The added capacity is scheduled to start at KF in Q2 2027 and at Ono in Q1 2028. Ibiden’s November 30 board approval of an Ono investment carries an FY2030 production target. [NVIDIA’s reservation announcement](https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout) · [Ibiden board notice](https://www.ibiden.com/ir/items/261130_koteshisan.pdf)
 
 - Browse a hand-curated semiconductor dependency graph across foundries, fabless design, EDA/IP, equipment, materials, substrates, memory, packaging, hyperscalers, and industrial demand.
 - Click a node to see dependencies, geography, lead times, chokepoint score, investor sensitivity records, and source IDs.
@@ -60,10 +68,10 @@ output directory: dist
 
 ## Data
 
-- `src/data/nodes.csv` - 87 companies and high-level attributes.
-- `src/data/edges.csv` - 205 directional dependencies.
+- `src/data/nodes.csv` - 89 companies and platforms with high-level attributes.
+- `src/data/edges.csv` - 210 directional dependencies.
 - `src/data/financial_sensitivity.csv` - sourced public-company revenue, capex, backlog, and exposure records keyed by node and scenario.
-- `src/data/sources.md` - 113 source IDs used by the CSV files.
+- `src/data/sources.md` - 117 source IDs used by the CSV files.
 
 Sources favor official annual reports, SEC and company pages, and industry reports from SIA, BCG, and SEMI. Some supplier-customer edges are public-claim heuristics where companies do not disclose exact volumes or customer mix.
 

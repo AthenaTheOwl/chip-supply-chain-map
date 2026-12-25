@@ -56,11 +56,11 @@ records with source links and active-scenario markers.
 
 ## alternatives
 
-- Live market-data feed - adds API keys, rate limits, vendor terms,
+- Live market-data feed: adds API keys, rate limits, vendor terms,
   and price noise.
-- Computed earnings forecast - implies calibration outside this map's
+- Computed earnings forecast: implies calibration outside this map's
   data.
-- Financial badges on graph nodes - competes with the chokepoint
+- Financial badges on graph nodes: competes with the chokepoint
   score and makes the default graph busy.
 
 ## rationale

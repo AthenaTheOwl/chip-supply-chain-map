@@ -4,7 +4,7 @@ asml,samsung-foundry,supplies-equipment,critical,EUV scanners for leading-edge n
 asml,intel-foundry,supplies-equipment,critical,EUV scanners for leading-edge nodes,s22
 asml,sk-hynix,supplies-equipment,high,EUV for advanced DRAM layers,s22
 asml,samsung-memory,supplies-equipment,high,EUV for advanced DRAM layers,s22
-asml,micron,supplies-equipment,high,EUV for advanced DRAM layers,s22
+asml,micron,supplies-equipment,high,Micron secured DUV and EUV systems through the end of the decade and prepaid for EUV capacity.,s118
 asml,smic,supplies-equipment,high,Advanced DUV access and controls shape China node progress,s22
 nikon,umc,supplies-equipment,medium,DUV lithography for mature-node fabs,s23
 nikon,globalfoundries,supplies-equipment,medium,DUV lithography for specialty fabs,s23
@@ -82,13 +82,13 @@ ube,ase,supplies-materials,medium,Polyimide and packaging materials,s47
 ajinomoto,ibiden,supplies-materials,critical,ABF resin film for build-up substrates,s48
 ajinomoto,unimicron,supplies-materials,critical,ABF resin film for build-up substrates,s48
 ajinomoto,shinko,supplies-materials,high,ABF resin film for build-up substrates,s48
-ibiden,nvidia,supplies-substrates,critical,ABF substrates for AI accelerator packages,s49
+ibiden,nvidia,supplies-substrates,critical,NVIDIA reports an Ono reservation advance. Added capacity targets a Q1 2028 ramp.,s116
 ibiden,amd,supplies-substrates,critical,ABF substrates for chiplet packages,s49
 ibiden,apple,supplies-substrates,high,Advanced substrates for custom SoCs,s49
 ibiden,tsmc,supplies-substrates,critical,Substrate support for advanced packaging flow,s49
 ibiden,nvidia-blackwell-gb200,supplies-substrates,critical,ABF substrates for large Blackwell accelerator packages,s49
 ibiden,amd-instinct-mi-family,supplies-substrates,high,ABF substrates for Instinct chiplet accelerator packages,s49
-unimicron,nvidia,supplies-substrates,high,ABF substrates for accelerator packages,s50
+unimicron,nvidia,supplies-substrates,high,NVIDIA reserved KF capacity. Additions are expected from Q2 2027 with full capacity by mid-2028.,s116
 unimicron,amd,supplies-substrates,high,ABF substrates for chiplet packages,s50
 unimicron,broadcom,supplies-substrates,high,ABF substrates for networking ASICs,s50
 unimicron,nvidia-blackwell-gb200,supplies-substrates,high,ABF substrates for Blackwell accelerator packages,s50
@@ -163,7 +163,8 @@ tongfu,amd,packages-for,high,Advanced package assembly and test ecosystem,s63
 tongfu,marvell,packages-for,medium,Assembly and test for networking silicon,s63
 disco,powertech,supplies-equipment,high,Dicing and grinding equipment for memory packaging,s34
 sk-hynix,nvidia,supplies-memory,critical,HBM for AI accelerator platforms,s54
-micron,nvidia,supplies-memory,high,HBM and GDDR for accelerator platforms,s53
+micron,nvidia,supplies-memory,high,Micron and NVIDIA are developing custom HBM4E. Micron gave no shipment date or allocation for that program.,s118
+micron,apple,supplies-memory,high,The December 16 agreements cover memory for Apple cellular modems. The partners expect Manassas production in 2028.,s119
 samsung-memory,nvidia,supplies-memory,high,HBM and GDDR for accelerator platforms,s55
 sk-hynix,nvidia-blackwell-gb200,supplies-memory,critical,HBM3E memory for Blackwell AI platforms,s83
 micron,nvidia-blackwell-gb200,supplies-memory,high,HBM3E memory for Blackwell AI platforms,s101
@@ -182,6 +183,11 @@ meta,nvidia,procures-from-fabless,critical,AI training accelerator demand,s67
 aws,nvidia-blackwell-gb200,procures-from-fabless,critical,EC2 P6e GB200 UltraServers for AI training and inference,s94
 microsoft,nvidia-blackwell-gb200,procures-from-fabless,high,Azure Blackwell cloud demand and NVIDIA partnership,s102
 google,nvidia-blackwell-gb200,procures-from-fabless,critical,A4X VMs powered by NVIDIA GB200 NVL72,s95
+google,nvidia-vera-rubin-nvl72,offers-platform,high,Google Cloud offers A5X instances powered by Vera Rubin,s114
+oracle-cloud,nvidia-vera-rubin-nvl72,offers-platform,high,OCI offers Vera Rubin NVL72 systems,s114
+microsoft,amd-helios,runs-workloads-on,high,Microsoft ran workloads on first Helios systems per AMD,s115
+meta,amd-helios,runs-workloads-on,high,Meta ran workloads on first Helios systems per AMD,s115
+oracle-cloud,amd-helios,runs-workloads-on,high,OCI ran workloads on first Helios systems per AMD,s115
 oracle-cloud,nvidia-blackwell-gb200,procures-from-fabless,critical,OCI GB200 NVL72 racks for reasoning and agentic AI,s96
 coreweave,nvidia-blackwell-gb200,procures-from-fabless,critical,Generally available GB200 NVL72 cloud instances,s97
 aws,amd,procures-from-fabless,high,Cloud accelerator and CPU demand,s64

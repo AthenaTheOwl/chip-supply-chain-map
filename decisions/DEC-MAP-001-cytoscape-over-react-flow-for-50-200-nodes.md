@@ -97,13 +97,13 @@ range planned for any future data refresh.
 
 ## alternatives
 
-- react-flow - workflow-editor focus; weaker centrality story; layout
+- react-flow: workflow-editor focus; weaker centrality story; layout
   quality drops below fcose at this node count.
-- vis-network - good physics engine; weaker React integration and
+- vis-network: good physics engine; weaker React integration and
   smaller add-on ecosystem.
-- d3-force - full control but reimplements centrality and
+- d3-force: full control but reimplements centrality and
   neighborhood helpers Cytoscape ships.
-- Hand-rolled SVG - turns into a layout-engine rewrite for the first
+- Hand-rolled SVG: turns into a layout-engine rewrite for the first
   iteration and a touch-handler rewrite for the second.
 
 ## rationale
@@ -112,8 +112,8 @@ The 78-node / 180-edge graph is small enough that Cytoscape's
 single-Core-per-component pattern works, large enough that automatic
 layout matters. Brandes betweenness runs against the GraphData
 adjacency in TypeScript (in `src/lib/scoring.ts`); the rest of the
-visual surface - node sizing by score, edge filtering by class,
-hover tooltips, tap selection - sits cleanly on Cytoscape's API.
+visual surface (node sizing by score, edge filtering by class,
+hover tooltips, tap selection) sits cleanly on Cytoscape's API.
 The library has strong TypeScript types, a Vite-friendly ESM build,
 and a stable extension surface.
 
