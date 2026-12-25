@@ -43,7 +43,7 @@ Spec 0001 is done when:
   `tailwind.config.cjs`. The deployed app stays untouched.
 - No backfill DECs for graph rendering details, scoring weights,
   scenario-by-scenario design notes, or UI panel design beyond the
-  five architectural DECs in this pass - those land when each surface
+  five architectural DECs in this pass. Those land when each surface
   earns its own spec (`0002-graph-render`, `0003-scoring-tune`, etc.)
   and the DECs land alongside.
 - No first dream output; the README documents the format and the

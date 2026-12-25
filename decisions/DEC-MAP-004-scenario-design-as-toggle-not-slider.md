@@ -104,13 +104,13 @@ scenarios compose multiplicatively. The control surface lives in
 
 ## alternatives
 
-- Continuous intensity slider - implies calibration the heuristic
+- Continuous intensity slider: implies calibration the heuristic
   does not have.
 - Multi-state dropdown (mild / moderate / severe) - same problem,
   milder.
-- Free-form scenario builder - turns a teaching tool into a
+- Free-form scenario builder: turns a teaching tool into a
   capacity-planning toy.
-- Single-scenario radio - hides the real compounding of disruptions.
+- Single-scenario radio: hides the real compounding of disruptions.
 
 ## rationale
 

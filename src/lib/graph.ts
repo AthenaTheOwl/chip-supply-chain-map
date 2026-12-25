@@ -1,3 +1,4 @@
+import { consumerNodeId, supplierNodeId } from "./edgeDirection";
 import edgesCsv from "../data/edges.csv?raw";
 import nodesCsv from "../data/nodes.csv?raw";
 import sourcesMd from "../data/sources.md?raw";
@@ -91,26 +92,4 @@ function toEdge(row: Record<string, string>): SupplyEdge {
     notes: row.notes,
     source_id: row.source_id
   };
-}
-
-function consumerNodeId(edge: SupplyEdge) {
-  if (
-    edge.relation === "procures-from-fabless" ||
-    edge.relation === "procures-from-foundry"
-  ) {
-    return edge.source;
-  }
-
-  return edge.target;
-}
-
-function supplierNodeId(edge: SupplyEdge) {
-  if (
-    edge.relation === "procures-from-fabless" ||
-    edge.relation === "procures-from-foundry"
-  ) {
-    return edge.target;
-  }
-
-  return edge.source;
 }

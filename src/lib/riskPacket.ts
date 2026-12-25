@@ -1,3 +1,4 @@
+import { consumerNodeId, supplierNodeId } from "./edgeDirection";
 import type { FinancialSensitivity } from "./financial";
 import { getScenarioById } from "./scenarios";
 import { strengthWeight, type ScoreMap } from "./scoring";
@@ -463,20 +464,6 @@ function edgeMatchesScenario(edge: SupplyEdge, graph: GraphData, scenarioId: str
     return false;
   }
   return scenario.impactOn(source) > 1 || scenario.impactOn(target) > 1;
-}
-
-function consumerNodeId(edge: SupplyEdge) {
-  if (edge.relation === "procures-from-fabless" || edge.relation === "procures-from-foundry") {
-    return edge.source;
-  }
-  return edge.target;
-}
-
-function supplierNodeId(edge: SupplyEdge) {
-  if (edge.relation === "procures-from-fabless" || edge.relation === "procures-from-foundry") {
-    return edge.target;
-  }
-  return edge.source;
 }
 
 function compareFinancialRecords(

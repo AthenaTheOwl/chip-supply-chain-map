@@ -108,12 +108,12 @@ from `src/lib/scenarios.ts`.
 
 ## alternatives
 
-- Pure betweenness - misses geography, substitutability, and lead
+- Pure betweenness: misses geography, substitutability, and lead
   time.
-- Capacity-simulation model - needs non-public capacity data.
-- Expert-weighted scorecard - hides methodology and breaks the audit
+- Capacity-simulation model: needs non-public capacity data.
+- Expert-weighted scorecard: hides methodology and breaks the audit
   trail.
-- Deep-learning predictor - overfits on a small outage corpus and is
+- Deep-learning predictor: overfits on a small outage corpus and is
   not reviewable.
 
 ## rationale

@@ -55,11 +55,11 @@ state and carries source IDs into the packet.
 
 ## alternatives
 
-- LLM-written narrative packet - generated prose can add claims outside
+- LLM-written narrative packet: generated prose can add claims outside
   the curated graph and source rows.
-- Persisted account watchlists - accounts and storage add product scope
+- Persisted account watchlists: accounts and storage add product scope
   that the MVP does not need.
-- Backend export service - the browser already has the graph, scores,
+- Backend export service: the browser already has the graph, scores,
   scenarios, financial records, and source references needed for the
   export.
 
