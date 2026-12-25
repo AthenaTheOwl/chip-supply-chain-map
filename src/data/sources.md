@@ -133,3 +133,4 @@ that the historical values were measured or pulled from a vendor feed.
 The synthesis methodology and the public news sources cited are in
 `docs/scoring-history.md`. The 2026-Q2 column matches the current
 snapshot the live app renders from `src/data/nodes.csv`.
+- **s120** - Micron Form 10-Q for the quarter ended December 3, 2026, filed December 18, 2026. Note 13 covers take-or-pay agreements, customer deposits and remaining performance obligations. Note 16 covers customer concentration. https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm *(last_checked: 2026-12-25)*
