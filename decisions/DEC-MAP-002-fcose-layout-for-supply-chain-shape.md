@@ -97,13 +97,13 @@ load.
 
 ## alternatives
 
-- dagre - strict-DAG rank layout; back-edges force a tangled vertical
+- dagre: strict-DAG rank layout; back-edges force a tangled vertical
   stack.
-- klay - layered layout; loses the geographic and type clusters.
-- cose - force-directed but older and less stable than fcose.
-- breadthfirst - tree layout; needs a root and hides cross-cluster
+- klay: layered layout; loses the geographic and type clusters.
+- cose: force-directed but older and less stable than fcose.
+- breadthfirst: tree layout; needs a root and hides cross-cluster
   edges.
-- preset - hand-coded coordinates; maintenance burden on every CSV
+- preset: hand-coded coordinates; maintenance burden on every CSV
   refresh.
 
 ## rationale

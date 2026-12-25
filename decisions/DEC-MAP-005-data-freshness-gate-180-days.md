@@ -105,12 +105,12 @@ GitHub issue, not failing the build.
 
 ## alternatives
 
-- 90 days - too aggressive for slow-moving supply-chain structure.
-- No gate - the legacy state; lets the attestation chain decay
+- 90 days: too aggressive for slow-moving supply-chain structure.
+- No gate: the legacy state; lets the attestation chain decay
   silently.
-- Real-time vendor feed - no vendor publishes the curated shape this
+- Real-time vendor feed: no vendor publishes the curated shape this
   app uses.
-- 365 days - too lax; misses two earnings cycles and likely a major
+- 365 days: too lax; misses two earnings cycles and likely a major
   industry announcement.
 
 ## rationale

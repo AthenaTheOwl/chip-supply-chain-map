@@ -1,6 +1,6 @@
-# dream 2026-W22 - engineering-grade run-evidence retrospective
+# dream 2026-W22: engineering-grade run-evidence retrospective
 
-**week of 2026-05-22 through 2026-05-29 - generated 2026-05-29 - model: claude-opus-4-7 - run by: learning.dream-orchestrator**
+**week of 2026-05-22 through 2026-05-29, generated 2026-05-29, model: claude-opus-4-7, run by: learning.dream-orchestrator**
 
 The Friday dream pass against chip-supply-chain-map. Seventeen commits
 landed on main during the window, almost all of them rounds 1 through

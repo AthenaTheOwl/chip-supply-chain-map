@@ -119,13 +119,13 @@ layperson cannot mistake the historical view for measured data.
   cost and license issues; vendors do not publish a per-node
   chokepoint time series; paid feed breaks the public-source
   attestation chain.
-- Web-scrape news archives and derive scores - brittle pipeline
+- Web-scrape news archives and derive scores: brittle pipeline
   and invents a methodology that erases the four-factor
   transparency in DEC-MAP-003.
 - Ship current-snapshot only (no time dimension) - the existing
   state of the app; misses the layperson intuition the slider
   builds.
-- Synthesize from a forecasting model - overfits the small outage
+- Synthesize from a forecasting model: overfits the small outage
   corpus and is not auditable.
 
 ## rationale
