@@ -99,7 +99,7 @@ deliberately portable across the portfolio.
   graduated.
 - `c11d774` - the schema-refresh commit. The point in this repo
   where the contract landed.
-- `scripts/validate_run_evidence.py` `cross_check` function - the
+- `scripts/validate_run_evidence.py` `cross_check` function, the
   validator side of the install.
 - `DEC-FIN-004` - the decision that authorises the cross-check
   contract.

@@ -1,5 +1,7 @@
 company,ticker,node_id,scenario_id,metric_name,metric_value,period,source_id,sensitivity_band,note
 NVIDIA,NVDA,nvidia,blackwell-mi-supply-drought,Data Center revenue,USD 193.7B,FY2026,s104,high,Blackwell shipment timing is tied to HBM and advanced packaging availability
+NVIDIA,NVDA,nvidia-vera-rubin-nvl72,ai-demand-spike,Data Center revenue,USD 107.6B,Q3 FY2027,s114,high,Quarterly segment revenue across the full Data Center business; Rubin revenue is not broken out
+AMD,AMD,amd-helios,ai-demand-spike,Data Center revenue,USD 8.5B,Q3 FY2026,s115,medium,Quarterly segment revenue includes EPYC CPUs and Instinct GPUs; Helios revenue is not broken out
 AMD,AMD,amd,blackwell-mi-supply-drought,Data Center revenue,USD 16.6B,FY2025,s105,high,Instinct and EPYC growth put accelerator supply near the earnings surface
 AMD,AMD,amd-instinct-mi-family,hbm-cowos-crunch,Data Center revenue,USD 16.6B,FY2025,s105,medium,Instinct shipment ramps depend on HBM and advanced packaging supply
 TSMC,TSM,tsmc,taiwan-ai-cluster-stress,Consolidated revenue,USD 122.42B,FY2025,s106,high,Taiwan leading edge and packaging concentration ties regional stress to revenue timing
@@ -11,3 +13,5 @@ Broadcom,AVGO,broadcom,ai-demand-spike,AI revenue,USD 12.2B,FY2024,s110,medium,C
 Marvell,MRVL,marvell,ai-demand-spike,Data center quarterly revenue,USD 1.3658B,4Q FY2025,s111,medium,Cloud AI systems and switching made data center the main quarterly mix
 CoreWeave,CRWV,coreweave,blackwell-mi-supply-drought,Revenue backlog,USD 66.8B,Dec. 31 2025,s112,high,Contracted AI cloud demand depends on timely GPU cluster capacity
 Oracle,ORCL,oracle-cloud,blackwell-mi-supply-drought,Capital expenditures,USD 21.2B,FY2025,s113,medium,Cloud data center buildout turns accelerator supply into capex timing
+Micron,MU,micron,hbm-cowos-crunch,Calendar 2027 HBM supply,All pricing and volumes finalized,Dec. 17 2026,s118,high,The supplier reported its 2027 HBM sold out. The disclosure gives no allocation by buyer and no HBM4E volume shipment date.
+Micron,MU,micron,hbm-cowos-crunch,Remaining performance obligations,USD 172B,Dec. 3 2026,s120,high,Company-wide figure based on committed volumes and minimum pricing. Micron expects about one-fourth as revenue over the next twelve months. The filing gives no HBM share and says the figure is not expected to indicate future revenue under these contracts.

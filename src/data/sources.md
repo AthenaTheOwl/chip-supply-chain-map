@@ -115,6 +115,14 @@ Each data row uses a `source_id` below. Many relationship rows are directional h
 - **s111** - Marvell fiscal 2025 financial results. https://investor.marvell.com/news-events/press-releases/detail/109/marvell-technology-inc-reports-fourth-quarter-and-fiscal-year-2025-financial-results *(last_checked: 2026-05-31)*
 - **s112** - CoreWeave fiscal 2025 financial results. https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm *(last_checked: 2026-05-31)*
 - **s113** - Oracle fiscal 2025 Form 10-K. https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm *(last_checked: 2026-05-31)*
+- **s114** - NVIDIA Q3 FY2027 results, November 17. Data Center segment revenue and Vera Rubin cloud availability. https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx *(last_checked: 2026-12-08)*
+- **s115** - AMD Q3 2026 results, November 3. Data Center segment revenue and customers running workloads on the first Helios systems. https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results *(last_checked: 2026-12-08)*
+
+- **s116** - NVIDIA, October 21, 2026. Substrate reservations at Ono and KF, with separate ramp dates. https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout *(last_checked: 2026-12-08)*
+- **s117** - Ibiden board, November 30, 2026. Planned JPY 171.5 billion capital investment at Ono with mass production from fiscal 2030. https://www.ibiden.com/ir/items/261130_koteshisan.pdf *(last_checked: 2026-12-08)*
+
+- **s118** - Micron FY2027 Q1 prepared remarks, December 17, 2026. Page 3 covers HBM allocation and qualification. Page 6 covers the ASML supply agreement. https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf#page=3 *(last_checked: 2026-12-20)*
+- **s119** - Apple and Micron, December 16, 2026. Modem memory purchase commitments and the expected start of Virginia production. https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ *(last_checked: 2026-12-20)*
 
 ## scenario-history data
 
@@ -125,3 +133,4 @@ that the historical values were measured or pulled from a vendor feed.
 The synthesis methodology and the public news sources cited are in
 `docs/scoring-history.md`. The 2026-Q2 column matches the current
 snapshot the live app renders from `src/data/nodes.csv`.
+- **s120** - Micron Form 10-Q for the quarter ended December 3, 2026, filed December 18, 2026. Note 13 covers take-or-pay agreements, customer deposits and remaining performance obligations. Note 16 covers customer concentration. https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm *(last_checked: 2026-12-25)*

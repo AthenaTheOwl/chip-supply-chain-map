@@ -12,6 +12,8 @@ hua-hong,Hua Hong Semiconductor,foundry,mature-node,CN,Shanghai,1347.HK,1996,Chi
 nvidia,NVIDIA,fabless,gpu,US,Santa Clara,NVDA,1993,AI accelerator and GPU platform leader,s11
 amd,AMD,fabless,cpu-gpu,US,Santa Clara,AMD,1969,CPU GPU and accelerator designer,s12
 nvidia-blackwell-gb200,NVIDIA Blackwell GB200,fabless,ai-accelerator-platform,US,Santa Clara,NVDA,2024,Grace Blackwell GB200 platform for training and real time inference,s83
+nvidia-vera-rubin-nvl72,NVIDIA Vera Rubin NVL72,fabless,ai-accelerator-platform,US,Santa Clara,NVDA,2026,Rack-scale platform available through Google Cloud and Oracle Cloud Infrastructure,s114
+amd-helios,AMD Helios,fabless,ai-accelerator-platform,US,Santa Clara,AMD,2026,First Helios systems combine Instinct MI450 Series GPUs with sixth-generation EPYC CPUs,s115
 amd-instinct-mi-family,AMD Instinct MI300X MI325X MI355X,fabless,ai-accelerator-platform,US,Santa Clara,AMD,2023,Instinct accelerator family for generative AI training and inference,s84
 cerebras-wse-cs,Cerebras WSE CS,fabless,wafer-scale-ai,US,Sunnyvale,private,2016,Wafer scale WSE and CS systems for frontier AI training,s86
 groq-lpu,Groq LPU,fabless,inference-accelerator,US,Mountain View,private,2016,Language Processing Unit platform for low latency AI inference,s87
@@ -54,11 +56,11 @@ siltronic,Siltronic,materials,wafers,DE,Munich,WAF.DE,1968,Silicon wafer supplie
 soitec,Soitec,materials,engineered-wafers,FR,Bernin,SOI.PA,1992,Engineered substrate supplier for RF power and FD-SOI,s46
 ube,UBE,materials,polyimide,JP,Tokyo,4208.T,1897,Polyimide and specialty chemical supplier,s47
 ajinomoto,Ajinomoto,materials,abf-film,JP,Tokyo,2802.T,1909,Supplier of Ajinomoto build-up film for substrates,s48
-ibiden,Ibiden,substrates,abf,JP,Ogaki,4062.T,1912,Advanced package substrate supplier,s49
+ibiden,Ibiden,substrates,abf,JP,Ogaki,4062.T,1912,Advanced substrate supplier. Ono capital investment approved November 30 targets mass production from FY2030.,s117
 unimicron,Unimicron,substrates,abf,TW,Taoyuan,3037.TW,1990,PCB and ABF substrate supplier,s50
 shinko,Shinko Electric Industries,substrates,package-substrates,JP,Nagano,6967.T,1946,Semiconductor package substrate and leadframe supplier,s51
 kyocera,Kyocera,substrates,ceramic-packages,JP,Kyoto,6971.T,1959,Ceramic package and electronic component supplier,s52
-micron,Micron,memory,dram-nand,US,Boise,MU,1978,DRAM NAND and HBM memory supplier,s53
+micron,Micron,memory,dram-nand,US,Boise,MU,1978,Micron finalized prices and volumes for its 2027 HBM supply. It began sampling HBM4E to multiple customers.,s118
 sk-hynix,SK Hynix,memory,dram-hbm,KR,Icheon,000660.KS,1983,DRAM NAND and HBM memory supplier,s54
 samsung-memory,Samsung Memory,memory,dram-nand,KR,Hwaseong,005930.KS,1983,DRAM NAND and HBM memory business,s55
 kioxia,Kioxia,memory,nand,JP,Tokyo,private,2017,NAND flash memory supplier,s56

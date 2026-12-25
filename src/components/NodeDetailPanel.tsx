@@ -120,7 +120,7 @@ export function NodeDetailPanel({
         <Metric label="country" value={node.country} />
         <Metric label="city" value={node.city} />
         <Metric label="ticker" value={node.public_ticker || "private"} />
-        <Metric label="founded" value={node.founded.toString()} />
+        <Metric label={node.subtype === "ai-accelerator-platform" ? "introduced" : "founded"} value={node.founded.toString()} />
       </dl>
 
       <FinancialSensitivityList
